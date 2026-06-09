@@ -65,6 +65,7 @@ Central documentation hub for the FinDash public monorepo. Start here, then foll
 
 | Document | Description |
 |----------|-------------|
+| [github-publish.md](github-publish.md) | Push to GitHub and make original repos private |
 | [Finance-Data-Platform scripts](../Finance-Data-Platform/scripts/README.md) | CLI and shell entrypoints |
 | [IMPROVEMENTS.md](../Finance-Data-Platform/docs/IMPROVEMENTS.md) | Legacy → current changes |
 | [aws_migration_blueprint.md](../Finance-Data-Platform/docs/archive/aws_migration_blueprint.md) | Historical AWS migration plan |
