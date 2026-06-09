@@ -1,0 +1,7 @@
+# Lambda deployment dependencies (manylinux2014_x86_64 — see scripts/package_lambda_linux.sh)
+cffi>=1.15.0
+cryptography>=41.0.0,<46.0.0
+google-api-python-client==2.196.0
+google-auth-oauthlib==1.4.0
+requests==2.34.2
+beautifulsoup4==4.14.3

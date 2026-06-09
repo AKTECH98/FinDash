@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Runtime data lives outside repo by default (FINDASH_DATA_ROOT=../data); ignore accidental in-repo copies
+data/
+data/**/*.db
+data/**/*.db-wal
+data/**/*.db-shm
+data/**/*.db-journal
+data/mailback_aws/downloads/**/*
+!data/mailback_aws/downloads/**/.gitkeep
+
+# AWS access keys (never commit)
+*accessKeys*.csv
+*_access_key*
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

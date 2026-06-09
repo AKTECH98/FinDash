@@ -1,0 +1,1 @@
+"""Mailback Streamlit dashboard package."""

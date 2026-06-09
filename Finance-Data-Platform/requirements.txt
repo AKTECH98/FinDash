@@ -1,0 +1,11 @@
+dbfread==2.0.7
+beautifulsoup4==4.14.3
+boto3==1.38.36
+google-api-python-client==2.196.0
+google-auth-oauthlib==1.4.0
+pandas==2.2.3
+plotly==5.24.1
+python-dotenv==1.2.2
+pyzipper==0.4.0
+requests==2.34.2
+streamlit==1.41.1

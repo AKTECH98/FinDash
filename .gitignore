@@ -1,0 +1,39 @@
+# Runtime data (use sample-data/ + symlink for local demo)
+data/
+
+# Secrets
+.env
+.env.*
+!.env.example
+Finance-Data-Platform/config/*
+!Finance-Data-Platform/config/.env.example
+*accessKeys*.csv
+*_access_key*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# SQLite sidecars
+*.db-wal
+*.db-shm
+*.db-journal
+
+# macOS
+.DS_Store
+
+# Build / tooling
+.vercel
+*.pem
